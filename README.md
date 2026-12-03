@@ -108,6 +108,46 @@ The assessment identified several areas requiring security improvements:
 - Risk classification and remediation
 - Technical documentation and reporting
 
+## Project Evidence & Screenshots
+
+
+### 1. Initial Reconnaissance
+
+![Initial Reconnaissance](Initial%20access%20RECON.png)
+
+### 2. Username Enumeration
+
+![Username Enumeration](username%20enumeration.png)
+
+### 3. SQL Injection Vulnerability
+
+![SQL Injection Vulnerability](SQL%20Vulnerability.png)
+
+### 4. Successful Authentication Assessment
+
+![SQL Injection Assessment](SQL%20Injection%202%20success.png)
+
+### 5. PDF Hash Analysis
+
+![PDF Hash Analysis](HASH%20calculator%201.png)
+
+### 6. PDF Encryption Analysis
+
+![PDF Analysis](report%202%20passw%20cracked.png)
+
+### 7. Metadata Investigation
+
+![Metadata Investigation](exiftool%20on%20report%203%20%7BDEEP%20RECONNAISSANCE%7D.png)
+
+### 8. Mediroza Shareholder Sheet
+
+![Mediroza Shareholder Sheet](MEDIROZA%20SHAREHOLDER%20SHEET.png)
+
+### 9. Staff Sheet
+
+![Mediroza Staff Sheet](MEDIROZA%20STAFF%20SHEET.png)
+
+
 ## Key Learning Outcomes
 
 This project strengthened my practical understanding of web application security and demonstrated how multiple security weaknesses can be interconnected.
@@ -130,5 +170,5 @@ The final deliverable was a structured penetration testing report containing:
 
 **Disclaimer:** This project was conducted as an authorised educational exercise under the scope provided by NetworkWalks. All activities were limited to the approved assessment environment. Never conduct security testing against systems without explicit written permission from their owners.
 
-**Training:** NetworkWalks | Week 4 | Batch B082
+**Training:** NetworkWalks | Week 4 | Batch B084B
 # *Author:* MUHABWA DAVIES
